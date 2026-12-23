@@ -1,4 +1,4 @@
-# Admin Dashboard – Custom Tailwind Utilities
+# Admin Dashboard – Custom Tailwind Classes
 
 A responsive Admin Dashboard built using HTML, CSS, and Tailwind CSS. This project focuses on creating a clean dashboard interface with reusable custom utility classes for consistent styling and layout management.
 
