@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Custom Tailwind Dashboard</title>
+
+    <link href="./output.css" rel="stylesheet">
+</head>
+
+<body class="bg-gray-100">
+
+    <div class="dashboard-layout">
+
+        
+
+        <aside class="sidebar">
+
+            <h1 class="text-2xl font-bold mb-10">
+                MyDashboard
+            </h1>
+
+            <nav class="space-y-3">
+
+                <a href="#" class="sidebar-link">Dashboard</a>
+
+                <a href="#" class="sidebar-link">Analytics</a>
+
+                <a href="#" class="sidebar-link">Projects</a>
+
+                <a href="#" class="sidebar-link">Messages</a>
+
+                <a href="#" class="sidebar-link">Settings</a>
+
+            </nav>
+
+        </aside>
+
+
+        
+
+        <main class="flex-1">
+
+            
+
+            <header class="dashboard-header">
+
+                <div>
+                    <h2 class="text-2xl font-bold text-gray-800">
+                        Dashboard
+                    </h2>
+
+                    <p class="text-gray-500 text-sm">
+                        Welcome back! Here's your overview.
+                    </p>
+                </div>
+
+                <button class="primary-btn">
+                    + Add Project
+                </button>
+
+            </header>
+
+
+            
+
+            <section class="p-8">
+
+                
+
+                <div class="stats-grid">
+
+                    <div class="stat-card">
+                        <p class="stat-title">Total Projects</p>
+                        <h3 class="stat-value">24</h3>
+                        <p class="text-green-600 text-sm mt-2">
+                            ↑ 12% this month
+                        </p>
+                    </div>
+
+
+                    <div class="stat-card">
+                        <p class="stat-title">Active Users</p>
+                        <h3 class="stat-value">1,250</h3>
+                        <p class="text-green-600 text-sm mt-2">
+                            ↑ 8% this month
+                        </p>
+                    </div>
+
+
+                    <div class="stat-card">
+                        <p class="stat-title">Pending Tasks</p>
+                        <h3 class="stat-value">18</h3>
+                        <p class="text-red-500 text-sm mt-2">
+                            ↓ 5% this month
+                        </p>
+                    </div>
+
+                </div>
+
+
+                
+
+                <div class="bg-white rounded-xl shadow-md mt-8 p-6">
+
+                    <div class="flex justify-between items-center mb-6">
+
+                        <h3 class="text-xl font-bold text-gray-800">
+                            Recent Projects
+                        </h3>
+
+                        <button class="secondary-btn">
+                            View All
+                        </button>
+
+                    </div>
+
+
+                    <table class="w-full">
+
+                        <thead>
+                            <tr>
+                                <th class="table-heading">Project</th>
+                                <th class="table-heading">Status</th>
+                                <th class="table-heading">Progress</th>
+                                <th class="table-heading">Action</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+
+                            <tr>
+                                <td class="table-data font-medium">
+                                    Website Development
+                                </td>
+
+                                <td class="table-data">
+                                    <span class="status-active">
+                                        Active
+                                    </span>
+                                </td>
+
+                                <td class="table-data">
+                                    85%
+                                </td>
+
+                                <td class="table-data">
+                                    <button class="text-blue-600 hover:underline">
+                                        Edit
+                                    </button>
+                                </td>
+                            </tr>
+
+
+                            <tr>
+                                <td class="table-data font-medium">
+                                    Mobile Application
+                                </td>
+
+                                <td class="table-data">
+                                    <span class="status-pending">
+                                        Pending
+                                    </span>
+                                </td>
+
+                                <td class="table-data">
+                                    45%
+                                </td>
+
+                                <td class="table-data">
+                                    <button class="text-blue-600 hover:underline">
+                                        Edit
+                                    </button>
+                                </td>
+                            </tr>
+
+
+                            <tr>
+                                <td class="table-data font-medium">
+                                    Admin Dashboard
+                                </td>
+
+                                <td class="table-data">
+                                    <span class="status-active">
+                                        Active
+                                    </span>
+                                </td>
+
+                                <td class="table-data">
+                                    70%
+                                </td>
+
+                                <td class="table-data">
+                                    <button class="text-blue-600 hover:underline">
+                                        Edit
+                                    </button>
+                                </td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+</body>
+
+</html>

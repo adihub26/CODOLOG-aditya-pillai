@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+
+@layer components {
+
+    .sidebar {
+        @apply bg-gray-900 text-white w-64 min-h-screen p-6;
+    }
+
+    .sidebar-link {
+        @apply block px-4 py-3 rounded-lg text-gray-300 hover:bg-gray-700 hover:text-white transition;
+    }
+
+    
+    .dashboard-header {
+        @apply flex justify-between items-center bg-white p-6 shadow-sm;
+    }
+
+    
+    .stat-card {
+        @apply bg-white p-6 rounded-xl shadow-md border border-gray-100;
+    }
+
+    .stat-title {
+        @apply text-gray-500 text-sm font-medium;
+    }
+
+    .stat-value {
+        @apply text-3xl font-bold text-gray-800 mt-2;
+    }
+
+    
+    .primary-btn {
+        @apply bg-blue-600 text-white px-5 py-2 rounded-lg hover:bg-blue-700 transition;
+    }
+
+    .secondary-btn {
+        @apply bg-gray-200 text-gray-700 px-5 py-2 rounded-lg hover:bg-gray-300 transition;
+    }
+
+    /* Table */
+    .table-heading {
+        @apply text-left text-gray-500 text-sm font-semibold p-4 border-b;
+    }
+
+    .table-data {
+        @apply p-4 border-b text-gray-700;
+    }
+
+    /* Status Badges */
+    .status-active {
+        @apply bg-green-100 text-green-700 px-3 py-1 rounded-full text-xs font-semibold;
+    }
+
+    .status-pending {
+        @apply bg-yellow-100 text-yellow-700 px-3 py-1 rounded-full text-xs font-semibold;
+    }
+}
+
+
+
+@utility dashboard-layout {
+    display: flex;
+    min-height: 100vh;
+}
+
+@utility stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.5rem;
+}
+
